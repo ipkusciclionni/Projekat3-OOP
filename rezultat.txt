@@ -1,0 +1,24 @@
+IGRAC:
+Player(Petar Petrovic) @ (20,15) 42x42 HP=0
+
+NEPRIJATELJI:
+Enemy(Goblin) @ (12,5) 32x32 DMG=20 HP=60
+Enemy(Orc) @ (100,100) 40x24 DMG=30 HP=80
+BossEnemy(Orc Shaman) @ (18,4) 16x16 DMG=35 HP=70
+Enemy(Skeleton Archer) @ (10,6) 24x48 DMG=15 HP=50
+BossEnemy(Lich Lord) @ (200,150) 18x18 DMG=40 HP=100
+
+NEPRIJATELJI U KOLIZIJI:
+Enemy(Goblin) @ (12,5) 32x32 DMG=20 HP=60
+BossEnemy(Orc Shaman) @ (18,4) 16x16 DMG=35 HP=70
+Enemy(Skeleton Archer) @ (10,6) 24x48 DMG=15 HP=50
+
+EVENT LOG:
+Dodat neprijatelj: Goblin
+Dodat neprijatelj: Orc
+Dodat neprijatelj: Orc Shaman
+Dodat neprijatelj: Skeleton Archer
+Dodat neprijatelj: Lich Lord
+Hit: Petar Petrovic by Goblin for 20 -> HP 90 -> 70
+Hit: Petar Petrovic by Orc Shaman for 70 -> HP 70 -> 0
+Hit: Petar Petrovic by Skeleton Archer for 15 -> HP 0 -> 0
